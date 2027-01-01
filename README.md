@@ -1,1 +1,1 @@
-https://t.me/vocabmllpww
+https://t.me/vocabmllpww_app
